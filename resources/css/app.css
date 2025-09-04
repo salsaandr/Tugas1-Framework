@@ -1,0 +1,88 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Font & background */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f8f9fa;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background: #343a40;
+    padding: 1rem;
+}
+.navbar .container {
+    display: flex;
+    gap: 20px;
+}
+.navbar .nav-link {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+.navbar .nav-link:hover {
+    color: #0dcaf0;
+}
+
+/* Konten */
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 2rem auto;
+}
+.title {
+    color: #007bff;
+    margin-bottom: 1rem;
+}
+.subtitle {
+    margin: 1.5rem 0 1rem;
+    color: #444;
+}
+
+/* Gambar */
+.hero {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.hero-img {
+    max-width: 200px;   
+    height: auto;       
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15); 
+}
+
+/* List fitur */
+.feature-list {
+    list-style: none;
+    padding-left: 0;
+}
+.feature-list li {
+    background: #fff;
+    margin-bottom: .6rem;
+    padding: .8rem 1rem;
+    border-left: 5px solid #007bff;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.feature-list li b {
+    color: #007bff;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    background: #343a40;
+    color: #fff;
+    font-size: 0.9rem;
+}
